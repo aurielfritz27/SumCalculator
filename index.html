@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MhykOpada</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div id="home" class="container">
+        <h1>Sum Calculator</h1>
+        <div>
+            <label>Enter first number</label>
+            <input type="text" id="num1">
+        </div>
+
+        <div>
+            <label placeholder="Second Number">Enter second number</label>
+            <input type="text" id="num2">
+        </div>
+
+        <div>
+            <label placeholder="Second Number">Enter third Number</label>
+            <input type="text" id="num3">
+        </div>
+
+        <div class="buttons">
+            <button onclick="sumCalculator()">Calculate</button>
+            <button onclick="clearFields()">Clear</button>
+        </div>
+
+        <p id="answer">Answer: <span>0</span></p>
+    </div>
+    
+    <script src="js/script.js"></script>
+</body>
+</html>
